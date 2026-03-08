@@ -1,0 +1,187 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #191919;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header text */
+.header-text {
+    margin-left: 10px;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+/* Menu container */
+.menu-container {
+    display: flex;
+    position: absolute;
+    top: 1.9rem;
+    right: 2rem;
+    gap: 2.4rem;
+    flex-wrap: wrap;
+}
+
+/* Tic-tac-toe cells */
+.cell {
+    width: min(110px, 20vw);
+    height: min(110px, 20vw);
+    border: 3px solid;
+    color: gray;
+    box-shadow: 0 0 0 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cellContainer {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: fit-content;
+    margin: 1rem auto;
+    gap: 5px;
+}
+
+/* Images inside cells */
+img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Status text */
+.status {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    text-align: center;
+}
+
+/* Buttons */
+.restart-btn,
+.js-reset-scores,
+.one-player-btn,
+.two-player-btn {
+    font-size: clamp(0.8rem, 1.5vw, 1rem);
+    font-weight: bold;
+    padding: 5px 8px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.restart-btn { color: #0047FF; }
+.js-reset-scores { color: #FF0F0F; }
+.one-player-btn { color: #31D922; }
+
+/* Reset option button */
+.js-reset-option {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+    margin: 6px;
+}
+
+/* Overlay backgrounds */
+.condition-fade-background,
+.fade-background {
+    width: 100%;
+    height: 100%;
+    background-color: #00000059;
+    position: fixed;
+    top: 0;
+}
+
+/* Popup containers */
+.condition-container,
+.option-container {
+    width: min(90%, 500px);
+    background-color: #313131;
+    padding: 10px 12px;
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 30px;
+}
+
+.message {
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+    font-weight: 500;
+    text-align: center;
+    padding: 7px;
+    margin-top: 2rem;
+}
+
+.restart-button-section,
+.button-section {
+    position: relative;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.yes-playagain-btn,
+.yes-btn,
+.no-btn {
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-weight: bold;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.yes-playagain-btn { background-color: #31D922; }
+.yes-btn { background-color: #0047FF; }
+.no-btn { background-color: #FF0F0F; }
+
+/* Table */
+table {
+    width: 100%;
+}
+tbody {
+    text-align: center;
+}
+.x-player-table {
+    font-size: clamp(1rem, 2.5vw, 1.7rem);
+    font-weight: bold;
+    color: #FF0F0F;
+}
+.y-player-table {
+    font-size: clamp(1rem, 2.5vw, 1.7rem);
+    font-weight: bold;
+    color: #0047FF;
+}
+.score-stats {
+    font-size: clamp(1rem, 2.5vw, 1.7rem);
+    font-weight: bold;
+    font-family: Helvetica, sans-serif;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .menu-container {
+        top: 1rem;
+        right: 1rem;
+        gap: 1rem;
+    }
+    .cell {
+        width: 25vw;
+        height: 25vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .cell {
+        width: 28vw;
+        height: 28vw;
+    }
+    .status {
+        font-size: 1.5rem;
+    }
+}

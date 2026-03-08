@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://kit.fontawesome.com/73e9c38d17.js" crossorigin="anonymous"></script>
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <div class="header">
+     <h1 class="hearder-text">Tic Tac Toe</h1>
+     <div class="menu-container">
+         <button class="restart-btn">
+           <i class="fa-solid fa-repeat fa-xl"></i>
+           </button>
+         <button class="js-reset-scores">
+           <i class="fa-solid fa-trash-can-arrow-up fa-xl">
+           </i></button>
+         <a href="one-player.html">
+           <button class="one-player-btn">
+            <i class="fa-solid fa-users fa-xl"></i>
+            </button>
+          </a>
+     </div>
+  </div>
+  
+<div class="cellContainer">
+  <div cellIndex="0" class="cell"></div>
+  <div cellIndex="1" class="cell"></div>
+  <div cellIndex="2" class="cell"></div>
+  <div cellIndex="3" class="cell"></div>
+  <div cellIndex="4" class="cell"></div>
+  <div cellIndex="5" class="cell"></div>
+  <div cellIndex="6" class="cell"></div>
+  <div cellIndex="7" class="cell"></div>
+  <div cellIndex="8" class="cell"></div>
+</div>
+<p class="wining-condition"></p>
+  <h2 class="status"></h2>
+  
+  <p class="js-score"></p>
+
+  <p class="reset-option"></p>
+  
+  <script src="game-scripts/two-player.js"></script>
+</body>
+</html>
